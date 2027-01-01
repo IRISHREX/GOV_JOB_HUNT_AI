@@ -41,3 +41,11 @@
   5. Updated `govt_jobs_applied.md` & `memory.md`, committed and pushed to `IRISHREX/GOV_JOB_HUNT_AI`.
 - **Questions Asked:** Requested **passport photo file** (plus left-thumb impression / handwritten declaration if prompted on IBPS upload step) when Sohel proceeds with OICL AO Generalist registration.
 - **How Completed:** **OICL AO Generalist** (`12 Jan 2027`, ₹1,000) is **100% eligible** and open at `https://ibpsreg.ibps.in/oiclaoapr26/`. Waiting on user for photo upload, CAPTCHA, registration OTP, and payment.
+
+### Task 3: Verified Passport Photo & Prepared IBPS-Sized Copies
+- **Steps Taken:**
+  1. Verified `C:\Users\irish\Downloads\passPic.jpeg` (`1104×1341 px`, `125 KB`) and `C:\Users\irish\Downloads\signSI.jpeg` (`1280×546 px`, `39 KB`).
+  2. Verified live OICL IBPS registration landing page (`https://ibpsreg.ibps.in/oiclaoapr26/` — `Recruitment of 596 Administrative Officers (Scale-I)`, closes `12/01/2027`).
+  3. Saved separate resized copies without modifying originals (`passPic_ibps.jpg`, `signSI_ibps.jpg`), updated `agent.md`, `govt_jobs_applied.md`, and `memory.md`, and pushed to `IRISHREX/GOV_JOB_HUNT_AI`.
+- **Questions Asked:** Handed off **New Registration** OTP, CAPTCHA, exact upload check (plus left-thumb impression & handwritten declaration), and **₹1,000** payment to Sohel.
+- **How Completed:** Files ready locally; `Applied` count remains **0** until official registration/application number appears.

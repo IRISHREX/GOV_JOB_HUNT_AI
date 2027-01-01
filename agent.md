@@ -28,7 +28,8 @@
 | **Education — 12th** | West Bengal (2015) — **`67%`** |
 | **Education — B.Tech** | **Mechanical Engineering** — JNTUH (2020) — **`6.81 CGPA` / `63.1%`** *(confirmed by user)* |
 | **Education — MCA** | IGNOU, Delhi — **`Ongoing (final year)`** *(confirmed by user — NOT completed yet; never claim completed MCA)* |
-| **Signature File (local)** | `C:\Users\irish\Downloads\signSI.jpeg` *(verify exact portal KB/pixel dimensions before upload)* |
+| **Passport Photo (local)** | `C:\Users\irish\Downloads\passPic.jpeg` *(~125 KB — resize/compress to portal specs before upload)* |
+| **Signature File (local)** | `C:\Users\irish\Downloads\signSI.jpeg` *(~39 KB — verify exact portal KB/pixel dimensions before upload)* |
 | **Certifications** | CompTIA Security+ *(In Progress — never claim certified)* • Ethical Hacking Training *(Completed Coursework)* |
 
 ---

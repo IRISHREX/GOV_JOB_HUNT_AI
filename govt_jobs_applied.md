@@ -32,5 +32,6 @@
 - **Address:** Dhulian, Murshidabad, West Bengal, PIN `742202`
 - **Qualification:** B.Tech (Mechanical Engineering), JNTUH (2020) — `6.81 CGPA` / `63.1%` (MCA ongoing — do NOT list as completed)
 - **10th / 12th:** `67%` (2013) / `67%` (2015)
-- **Signature file:** `C:\Users\irish\Downloads\signSI.jpeg`
-- **Still needed from user:** **Passport photo file** (plus IBPS handwritten declaration & left-thumb impression when prompted on the upload page), login/CAPTCHA, and **₹1,000** fee payment.
+- **Photo file (original):** `C:\Users\irish\Downloads\passPic.jpeg` (`1104×1341 px`, `~125 KB`)
+- **Signature file (original):** `C:\Users\irish\Downloads\signSI.jpeg` (`1280×546 px`, `~39 KB`)
+- **Still needed from user:** Click **`Click here for New Registration`** on the open IBPS tab (`https://ibpsreg.ibps.in/oiclaoapr26/`), verify exact KB/px guidelines on the portal, upload photo/signature/left-thumb/handwritten declaration, solve CAPTCHA/OTP, and complete **₹1,000** fee payment.
