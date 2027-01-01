@@ -81,3 +81,12 @@
   5. Updated `govt_jobs_applied.md` & `memory.md` and pushed to `IRISHREX/GOV_JOB_HUNT_AI`.
 - **Questions Asked:** Requested Sohel to add any **prior experience letters** (to exceed IIT KGP's 3-yr requirement), upload the resized photo/sign + merged PDFs, complete declarations, and pay **₹500 (IIT KGP)** / **₹1,500 (IIEST)**.
 - **How Completed:** Both applications filled up to **Uploads & Payment** (`Applied`: **0** until official final submission & payment confirmations appear).
+
+### Task 7: Uploaded Photo, Signature & All 6 PDFs on IIT KGP; Payment Postponed
+- **Steps Taken:**
+  1. Created all 5 merged PDFs in `C:\PERSONAL_DOCUMENTS\upload_ready_iitkgp\` via Chrome headless (`PAN.pdf`, `Age_Proof_10th_Cert.pdf`, `10th_Merged.pdf`, `12th_Merged.pdf`, `BTech_Merged.pdf`).
+  2. Located verified experience proofs in `C:\PERSONAL_DOCUMENTS\Sohel-JOB-docs\` and staged clean copies in `C:\PERSONAL_DOCUMENTS\upload_ready_iitkgp\exp\`.
+  3. **IIT Kharagpur (`R1926JXE10881`):** Uploaded & confirmed **Photo & Signature** (`140×185` / `220×90 px`) and **all 6 required PDF enclosures** (`ID_PAN`, `Age_proof`, `10th_CLASS-10`, `10+2_CLASS-12`, `Under Graduate_B.Tech.`, `Techstar Exp`).
+  4. User chose to **postpone payment** for both portals. Updated `govt_jobs_applied.md` & `memory.md` and pushed to `IRISHREX/GOV_JOB_HUNT_AI`.
+- **Questions Asked:** None pending.
+- **How Completed:** `Applied`: **0** | `Prepared (Payment Pending)`: **2** (**IIEST Shibpur `RO/NO/26/35` — `08 Jan 2027`**, **IIT Kharagpur `R1926JXE10881` — `29 Jan 2027`**).
