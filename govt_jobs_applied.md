@@ -1,37 +1,47 @@
 # Government / PSU / Banking / Defence IT Jobs Applied Log — Sohel Islam
 
-> Separate tracker strictly for Government, PSU, Banking IT, and Defence/Cybersecurity notifications.  
+> Separate tracker strictly for **West Bengal** Government / PSU / INI / District / Panchayat / Municipality notifications.  
 > Do **NOT** mix with private-sector `job application applied.md` (`IRISHREX/JOB_HUNT_AI`).  
 > Only mark **`Applied`** once an official confirmation / application number is received.
 
 ---
 
-## 2027-01-01 — Run 1 (Confirmed Profile: General / B.Tech Mech 6.81 CGPA (63.1%) / MCA Ongoing)
+## 2027-01-01 — Run 2 (**DEEP WEST BENGAL SCAN** | General | B.Tech Mech 63.1% | MCA Ongoing | Age 29)
 
-**Daily Count:** `Applied`: **0** | `Prepared (Ready in Chrome)`: **1** *(OICL Generalist)* | `Verify PDF`: **1** *(NeGD AM/DM Tech Solutions)* | `Upcoming`: **1** *(UPSC CSE 2027)* | `Skipped / Ineligible`: **7**
+**Daily Count:** `Applied`: **0** | `Prepared (100% Eligible WB, Open in Chrome)`: **2** *(+1 rolling portal)* | `Upcoming (WB)`: **2** | `Skipped / Ineligible / Closed`: **14**
 
-| Organization | Post | Last Date | Fee | Eligibility | Status | Official Link |
-|---|---|---|---|---|---|---|
-| **OICL (Oriental Insurance)** | Administrative Officer (Scale-I) — **Generalist** *(200 posts)* | **12 Jan 2027** | **₹1,000** (General/UR) | **ELIGIBLE** — Age 21–30 as of 30/11/2026 (`14/07/1997` fits); any graduate ≥60% (`B.Tech Mech 6.81 CGPA / 63.1%`). *Note: IT Specialist skipped (requires B.Tech CS/IT or completed MCA).* | **Prepared** *(IBPS tab opened — needs photo + login/CAPTCHA/payment)* | https://ibpsreg.ibps.in/oiclaoapr26/ |
-| **NeGD (Digital India / MeitY)** | Assistant Manager / Deputy Manager / Manager, Technical Solutions – Data Engineer *(Delhi/Noida)* | **06 Jan 2027** | Nil *(contractual)* | **Verify PDF** — Live `negd.gov.in/careers/` tab shows no AppSec/VAPT posting as of 01/01/2027 (only GM/Language Experts/Tech Solutions Data Eng.) | **Prepared** *(PDF to verify)* | https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/12/Technical-Solution-Managers-Data-Engineer-December.pdf |
-| **NCS (National Career Service)** | Central govt portal | Rolling | Free | Login required to filter IT/govt openings accepting any engineering graduate | **Prepared** *(tab opened)* | https://www.ncs.gov.in/ |
-| **UPSC** | Civil Services Exam (CSE) 2027 | **Opens 13 Jan – Closes 02 Feb 2027** | ₹100 (General male) | **ELIGIBLE (Upcoming)** — Max 32 yrs (UR), any graduate | **Upcoming** | https://upsconline.nic.in |
-| **NIELIT Delhi Centre (CRIS)** | Senior Programmer / System Analyst *(Advt `07/361/2026/NDL/FM`)* | **05 Jan 2027** | ₹750 per post | **Ineligible** — Requires completed B.Tech CS/IT/ECE or **completed MCA** (user confirmed MCA is **ongoing**) | **Skipped** | https://www.nielit.gov.in/delhi/recruitments |
-| **NFSU Bhubaneswar** | Junior Scientific Officer (Cyber Security / Digital Forensics) | **07 Jan 2027** | ₹500 | **Ineligible** — Requires completed B.Tech CS/IT/ECE or **completed MCA** + 5 yrs cyber/forensics exp | **Skipped** | https://nfsu.ac.in/career |
-| **IIM Kozhikode** | Support Engineer (IT) *(Advt `C-97/2026-IIMK.HR`)* | **19 Jan 2027** | Nil | **Ineligible** — Requires completed B.Tech CS/IT/ECE/EE or **completed MCA** + 1 yr post-qual exp | **Skipped** | https://iimk.ac.in/careers |
-| **IIFT** | Computer Programmer / Network Manager | **14 Jan 2027** | Nil | **Ineligible** — Requires completed B.Tech CS/IT or **completed MCA** + 3 yrs post-qual exp | **Skipped** | https://www.iift.ac.in/iift/index.php |
-| **NIT Warangal** | Principal Scientific/Technical Officer & Sr. Technical Officer (ICT) | **16 Jan 2027** | ₹1,500 | **Ineligible** — Senior Level-12/14 deputation posts | **Skipped** | https://www.nitw.ac.in |
-| **IICA** | Technical Lead – IT & Platform Delivery | **12 Jan 2027** | Nil | **Ineligible** — Requires 15 yrs IT exp + B.Tech CS/IT/ECE | **Skipped** | https://iica.nic.in |
-| **BISAG-N** | Young Professional (I & II) | **22 Jan 2027** | Nil | **Ineligible (Age)** — Max 26 yrs | **Skipped** | https://bisag-n.gov.in |
-| **BARC** | Scientific Officer (OCES / DGFS 2027 — Mechanical) | **12 Jan 2027** | ₹500 | **Ineligible (Age)** — Max 26 yrs (UR) as of 01/08/2027; turns **30** on `14/07/2027` | **Skipped** | https://www.barcocesexam.in/ |
-| **BHEL** | Engineer Trainee (Mechanical) *(Advt `02/2026`)* | **28 Dec 2026** *(Closed)* | ₹1,072 | **Closed & Age** — Max 27 yrs, deadline passed | **Skipped** | https://careers.bhel.in |
+### A. Active Eligible & Upcoming West Bengal Openings
 
-### Ready-to-Use Confirmed Details for OICL Generalist (`https://ibpsreg.ibps.in/oiclaoapr26/`)
-- **Category:** `General (UR)`
-- **DOB:** `14/07/1997` (Age 29)
+| Organization | Level / Location | Post | Last Date | Fee | Eligibility | Status | Official Link |
+|---|---|---|---|---|---|---|---|
+| **IIEST Shibpur** | Central INI — **Howrah, WB** | **Superintendent** *(3 posts, Group B, Level 6 ₹35.4k–₹1.12L)* *(Advt `RO/NO/26/35`)* | **08 Jan 2027** *(SAMARTH)* + **14 Jan 2027** *(Google Form PDF)* | **₹1,500** (General) | **100% ELIGIBLE** — First Class Bachelor's in any discipline (`B.Tech 63.1%`), computer Word/Excel skills, age ≤30 (`29` fits!) | **Prepared** *(SAMARTH tab opened)* | https://iiestsnt.samarth.edu.in/ |
+| **IIT Kharagpur** | Central INI — **Kharagpur, WB** | **Junior Executive** *(43 posts, Level 6 ₹35.4k–₹1.12L)* *(Advt `R/19/2026`)* | **29 Jan 2027** (11:59 PM) | **₹500** (General) | **100% ELIGIBLE** — Any Bachelor's + 3 yrs exp + computer office skills, age ≤30 on `29/01/2027` (`29` fits!) | **Prepared** *(tab opened)* | https://www.iitkgp.ac.in/non-teaching-positions |
+| **IIT Kharagpur SRIC** | Central INI — **Kharagpur, WB** | Temporary Project Staff / IT / Research roles | Rolling *(Jan 2027)* | Nil | Check live project rows for B.Tech / IT exp fit | **Prepared** *(tab opened)* | https://erp.iitkgp.ac.in/SricWeb/temporaryJobs.htm |
+| **WBPRB (WB Police)** | State Board — **All WB** | Constable & Lady Constable *(Notice `2026/38 & 39`)* | **Opens 15 Jan – Closes 15 Feb 2027** | Verify on release | **ELIGIBLE (Upcoming)** — 10th pass, age 18–35 yrs (General fits), Bengali language | **Upcoming** *(tab opened)* | https://prb.wb.gov.in/ |
+| **WB Gram Panchayat** | 3-Tier Panchayat (**GP / Block / Zilla Parishad**) | ~**7,119 posts** *(DEO, Assistant, Clerk, Secretary, Sahayak)* | **Expected 2027** *(district vacancy reports in progress Jan 2027)* | Verify on release | **Watchlist** — Monitor WBPSC / P&RD portal | **Upcoming** *(tab opened)* | https://psc.wb.gov.in/ |
+
+### B. Checked & Skipped / Ineligible / Closed (West Bengal Deep Audit)
+
+| Organization | Level / Location | Post | Last Date | Reason Skipped | Official Link |
+|---|---|---|---|---|---|
+| **IIEST Shibpur** | Howrah, WB | Personal Assistant *(2 posts)* | **08 Jan 2027** | Needs 100 WPM shorthand stenography | https://iiestsnt.samarth.edu.in/ |
+| **Visva-Bharati** | Birbhum, WB | Sr. System Analyst & JE Civil *(Advt `04/2026`)* | **04 Jan 2027** | SSA needs B.Tech CSE + 9 yrs / MCA + 8 yrs; JE is **Civil** (not Mech) | https://www.visvabharati.ac.in/ |
+| **Visva-Bharati / WB Govt** | Murshidabad & WB blocks | Aspirational Block Fellows (ABF, 26 posts) | **05 Jan 2027** | Needs **completed Post-Graduation** (MCA ongoing) | https://www.visvabharati.ac.in/ |
+| **WBPSC** | State — All WB | Sub-Inspector of Schools *(Advt `09/2026`, 296 posts)* | **28 Jan 2027** | Needs **B.Ed / Teaching degree** + 2nd Class Hons/Master's | https://psc.wb.gov.in/ |
+| **Murshidabad Health (DHFWS)** | District — Murshidabad | 131 + 184 posts *(MO, AYUSH, Pharmacist, Nurse, ANM, PHM)* | **14 / 20 Jan 2027** | Clinical / medical / nursing degrees only | https://wbhealth.gov.in/ |
+| **Howrah Health (DHFWS)** | District — Howrah | NHM/NUHM/RBSK posts | **05 Jan 2027** | Clinical / medical / pharmacist degrees only | https://wbhealth.gov.in/ |
+| **Kalimpong Sadar** | District — Kalimpong | ASHA (20 posts) | **27 Jan 2027** | Female local resident health worker role | — |
+| **MSCWB / KMC** | Municipality — Kolkata | Municipal Service Commission / KMC | — | No new Jan 2027 IT/Engineering/General notifications live (only prior interview notices) | https://www.mscwb.org/ |
+| **WBPDCL** | State PSU — WB | Advisor / Sr. Executive *(Advt `2026/04`)* | **04 Jan 2027** | Contractual for **retired** personnel | https://www.wbpdcl.co.in/ |
+| **WBSETCL / WBSEDCL** | State PSU — WB | JE / Tech Asst / Security | **15 / 31 Dec 2026** | **Closed** | https://www.wbsetcl.in/ |
+| **ISI Kolkata** | Central INI — Kolkata | Apprentice *(52 slots)* | **21 Jan 2027** | Max **25 yrs**, passing year 2024–2026 only | https://www.isical.ac.in/ |
+| **GRSE Kolkata** | Defence PSU — Kolkata | Cost Trainee *(Advt `2026/06`)* | **05 Jan 2027** | Finance/Cost Accounting only | https://grse.in/ |
+| **RRC ER / SER Kolkata** | Railways — WB | Act Apprentices (3,304 / 3,565 slots) | **21 / 29 Jan 2027** | ITI / max age ~24 yrs | — |
+| **Calcutta High Court** | Judiciary — Kolkata | District Judge (Entry Level) | **14 Jan 2027** | Law degree / judicial service | — |
+| **OICL (All-India)** | Insurance PSU | Administrative Officer (Generalist) | **12 Jan 2027** | **Skipped per user request** (non-WB preference) | https://ibpsreg.ibps.in/oiclaoapr26/ |
+
+### Ready-to-Use Confirmed Details (IIEST Shibpur & IIT Kharagpur)
+- **Category:** `General (UR)` • **DOB:** `14/07/1997` (Age 29)
 - **Address:** Dhulian, Murshidabad, West Bengal, PIN `742202`
-- **Qualification:** B.Tech (Mechanical Engineering), JNTUH (2020) — `6.81 CGPA` / `63.1%` (MCA ongoing — do NOT list as completed)
-- **10th / 12th:** `67%` (2013) / `67%` (2015)
-- **Photo file (original):** `C:\Users\irish\Downloads\passPic.jpeg` (`1104×1341 px`, `~125 KB`)
-- **Signature file (original):** `C:\Users\irish\Downloads\signSI.jpeg` (`1280×546 px`, `~39 KB`)
-- **Still needed from user:** Click **`Click here for New Registration`** on the open IBPS tab (`https://ibpsreg.ibps.in/oiclaoapr26/`), verify exact KB/px guidelines on the portal, upload photo/signature/left-thumb/handwritten declaration, solve CAPTCHA/OTP, and complete **₹1,000** fee payment.
+- **Education:** B.Tech (Mechanical Engineering), JNTUH (2020) — `6.81 CGPA` / `63.1%` • 10th/12th: `67%` • MCA: **Ongoing** *(do NOT list as completed)*
+- **Photo / Signature (ready):** `C:\Users\irish\Downloads\passPic.jpeg` (`125 KB`) & `C:\Users\irish\Downloads\signSI.jpeg` (`39 KB`) — smaller copies `passPic_ibps.jpg` (`45.4 KB`) and `signSI_ibps.jpg` (`14.6 KB`) also ready.

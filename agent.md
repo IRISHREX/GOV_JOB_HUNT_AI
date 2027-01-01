@@ -34,12 +34,10 @@
 
 ---
 
-## 2. Target Sectors & Discovery Sources
+## 2. Target Sectors & Discovery Sources (**WEST BENGAL PRIORITY**)
 
-- **Cybersecurity & IT Govt/R&D:** CERT-In, NIC, NIELIT, C-DAC, STQC, DRDO, ISRO, BEL, ECIL, BARC, NTRO, NeGD, Digital India Corporation (DIC), NFSU, BIS, C-DOT, RailTel, BSNL, any govt IT org.
-- **Banking / Insurance IT & Officer:** SBI, IBPS, RBI, PNB, Bank of Baroda, OICL, NIACL, LIC.
-- **Central / State:** SSC, UPSC (lateral/IT & general), WBPSC / West Bengal govt IT (WBSETCL, etc.), NCS (`ncs.gov.in`), Employment News.
-- **Aggregators (Discovery ONLY):** FreeJobAlert, SarkariResult, IndGovtJobs — **ALWAYS verify on the official `.gov.in` / `.nic.in` / `.org.in` / `.ac.in` portal before preparing or applying!**
+- **Primary Focus (per user):** **West Bengal** State Govt, Central Govt/INI/PSU offices in West Bengal (**IIT Kharagpur, ISI Kolkata, C-DAC Kolkata, NIELIT Kolkata, BEL Kolkata, GRSE, WBPSC, WBPRB, WBSETCL, WBSEDCL, WBPDCL, WB Gram Panchayat, WB Health, District portals like Murshidabad**).
+- **Discovery Sources:** Official `.gov.in` / `.wb.gov.in` / `.ac.in` portals first; aggregators (FreeJobAlert, Karmasandhan, IndGovtJobs) strictly for link discovery — always verify on the official site before applying.
 
 ---
 

@@ -49,3 +49,25 @@
   3. Saved separate resized copies without modifying originals (`passPic_ibps.jpg`, `signSI_ibps.jpg`), updated `agent.md`, `govt_jobs_applied.md`, and `memory.md`, and pushed to `IRISHREX/GOV_JOB_HUNT_AI`.
 - **Questions Asked:** Handed off **New Registration** OTP, CAPTCHA, exact upload check (plus left-thumb impression & handwritten declaration), and **₹1,000** payment to Sohel.
 - **How Completed:** Files ready locally; `Applied` count remains **0** until official registration/application number appears.
+
+### Task 4: Pivoted Strictly to West Bengal Govt Jobs (Skipped OICL)
+- **Steps Taken:**
+  1. User requested skipping OICL IBPS and focusing **strictly on West Bengal** jobs.
+  2. Updated `agent.md` Section 2 to lock in **West Bengal priority**.
+  3. Searched active Dec 2026 / Jan 2027 West Bengal govt / PSU / INI recruitments (`WBPSC`, `WBPRB`, `WBSETCL`, `WBSEDCL`, `WBPDCL`, `IIT Kharagpur`, `ISI Kolkata`, `GRSE`, `C-DAC Kolkata`, `NIELIT Kolkata`, `WB Gram Panchayat`, `WB Health`).
+  4. Verified top eligible West Bengal opening: **IIT Kharagpur Non-Teaching (`R/19/2026`, 78 posts, closes `29 Jan 2027`, ₹500)** — **Junior Executive (43 posts)** fits `General`, age `29 ≤ 30`, any Bachelor's + 3 yrs exp! Also **WBPRB Constable** (`15 Jan – 15 Feb 2027`) upcoming, **WB Gram Panchayat** watchlist.
+  5. Skipped `WBPSC SI of Schools` (requires B.Ed), `ISI Kolkata Apprentice` (max 25 yrs), `WBPDCL` (retired personnel), `WBSETCL/WBSEDCL` (closed), `GRSE Cost Trainee` (Finance).
+  6. Opened 4 official West Bengal portals in separate `JobHuntProfile` Chrome tabs (`iitkgp.ac.in/non-teaching-positions`, `erp.iitkgp.ac.in/SricWeb/temporaryJobs.htm`, `psc.wb.gov.in`, `prb.wb.gov.in`).
+  7. Updated `govt_jobs_applied.md` & `memory.md` and pushed to `IRISHREX/GOV_JOB_HUNT_AI`.
+- **Questions Asked:** None pending — waiting for Sohel to review the **IIT Kharagpur** tab (`R/19/2026`) and handle login/OTP/CAPTCHA/payment if applying.
+- **How Completed:** **1 strong eligible WB regular opening** (`IIT Kharagpur Jr. Executive`, **29 Jan 2027**) + **1 rolling WB project portal** (`IITKGP SRIC`) + **2 upcoming WB drives** (`WBPRB`, `WB Gram Panchayat`).
+
+### Task 5: Deep West Bengal Scan Across All Tiers (Panchayat → Municipality → District → State → Central INIs)
+- **Steps Taken:**
+  1. Searched across Gram Panchayat/Block/Zilla Parishad (Murshidabad + all WB), Municipality (`mscwb.org`, `kmcgov.in`), State Health (`wbhealth.gov.in`), WBPSC, WBPRB, State Power PSUs (`WBPDCL/WBSETCL/WBSEDCL`), Central INIs (`IIT KGP`, `IIEST Shibpur`, `Visva-Bharati`, `AIIMS Kalyani`, `IISER Kolkata`, `NIT Durgapur`, `Jadavpur Univ`), Courts (`Calcutta HC`), and Railways (`RRC ER/SER`).
+  2. Found **2nd 100% ELIGIBLE regular WB Group-B Level 6 opening**: **IIEST Shibpur — Superintendent** (`Advt RO/NO/26/35`, 3 posts, Howrah WB, **`08 Jan 2027`** on SAMARTH + Google Form PDF by **`14 Jan 2027`**, ₹1,500, First Class Bachelor's any discipline, max 30 yrs!).
+  3. Opened `https://iiestsnt.samarth.edu.in/`, `https://www.iiests.ac.in/`, and `https://www.visvabharati.ac.in/` in separate `JobHuntProfile` Chrome tabs.
+  4. Verified **WB Gram Panchayat (~7,119 posts)** is in administrative vacancy-reporting phase (Jan 2027) — official dates not yet released.
+  5. Updated `govt_jobs_applied.md` & `memory.md` and pushed to `IRISHREX/GOV_JOB_HUNT_AI`.
+- **Questions Asked:** None pending — waiting for Sohel to choose **IIEST Shibpur Superintendent (`08 Jan 2027`)** and/or **IIT Kharagpur Jr. Executive (`29 Jan 2027`)**.
+- **How Completed:** **2 confirmed 100% eligible regular Level-6 WB jobs** (`IIEST Shibpur` + `IIT Kharagpur`) + **1 rolling SRIC portal** + **2 upcoming WB drives** (`WBPRB`, `WB Gram Panchayat`).
