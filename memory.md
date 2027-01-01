@@ -71,3 +71,13 @@
   5. Updated `govt_jobs_applied.md` & `memory.md` and pushed to `IRISHREX/GOV_JOB_HUNT_AI`.
 - **Questions Asked:** None pending — waiting for Sohel to choose **IIEST Shibpur Superintendent (`08 Jan 2027`)** and/or **IIT Kharagpur Jr. Executive (`29 Jan 2027`)**.
 - **How Completed:** **2 confirmed 100% eligible regular Level-6 WB jobs** (`IIEST Shibpur` + `IIT Kharagpur`) + **1 rolling SRIC portal** + **2 upcoming WB drives** (`WBPRB`, `WB Gram Panchayat`).
+
+### Task 6: Filled Both IIEST Shibpur & IIT Kharagpur Forms Through Education & Experience
+- **Steps Taken:**
+  1. Read certificates from `C:\PERSONAL_DOCUMENTS` (verified Father's Name `MD SAIDUR RAHAMAN`, 10th WBBSE `67.14%` 2013, 12th WBCHSE `67.80%` 2015, B.Tech Mech JNTUH `6.81 CGPA` / `63.1%` Nov 2020 First Class; never committed raw ID numbers or document scans to GitHub).
+  2. Collected Mother's Name (`Aklema Khatun`), Spouse's Name (`Samima Khatun`), and Place of Birth (`Dhuliyan, Murshidabad, West Bengal`).
+  3. **IIT Kharagpur (`R1926JXE10881`):** Saved Personal Info, all 3 Education rows (`CLASS-10`, `CLASS-12`, `B.Tech.`), and current Experience (`Techstar Software Development India Pvt Ltd`, Jan 2026 – Jan 2027, ₹1,14,000/mo). Created exact pixel-sized upload copies in `C:\PERSONAL_DOCUMENTS\upload_ready_iitkgp\` (`photo_iitkgp_140x185.jpg` & `sign_iitkgp_220x90.jpg`).
+  4. **IIEST Shibpur (`RO/NO/26/35`):** Saved Personal Details (age verified `29y 4m 21d` as on `2026-12-04`), Schooling (`10th/12th`), Graduation (`B.Tech. Mechanical Engineering, CGPA 6.81, 2020`), and filled Present Employment Details.
+  5. Updated `govt_jobs_applied.md` & `memory.md` and pushed to `IRISHREX/GOV_JOB_HUNT_AI`.
+- **Questions Asked:** Requested Sohel to add any **prior experience letters** (to exceed IIT KGP's 3-yr requirement), upload the resized photo/sign + merged PDFs, complete declarations, and pay **₹500 (IIT KGP)** / **₹1,500 (IIEST)**.
+- **How Completed:** Both applications filled up to **Uploads & Payment** (`Applied`: **0** until official final submission & payment confirmations appear).
