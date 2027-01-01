@@ -12,7 +12,7 @@
 |---|---|
 | **Full Name** | Sohel Islam |
 | **Date of Birth** | `14/07/1997` *(Age **29** as of 01/01/2027; turns **30** on 14/07/2027)* |
-| **Category / Caste** | **NOT PROVIDED — ASK USER** *(never assume UR/OBC/SC/ST/EWS)* |
+| **Category / Caste** | **`General (UR)`** *(confirmed by user)* |
 | **Aadhaar / PAN** | *[REDACTED — never commit raw ID numbers to GitHub; ask/enter locally only when required]* |
 | **Marital Status** | Married |
 | **Permanent Address** | Dhulian, Murshidabad, West Bengal, India — PIN `742202` |
@@ -26,8 +26,8 @@
 | **Core Tech Stack** | Java, Spring Boot, Spring Security, Microservices, REST APIs, AWS (`EC2`, `IAM`, `S3`, `ECS`), Azure, Linux, Python, Node.js, React/Next.js, AppSec, DevSecOps, Vulnerability Remediation, HashiCorp Vault, Splunk, GitLab CI/CD |
 | **Education — 10th** | West Bengal (2013) — **`67%`** |
 | **Education — 12th** | West Bengal (2015) — **`67%`** |
-| **Education — B.Tech** | **Mechanical Engineering** — JNTUH (2020) — **`6.81 CGPA`** *(verify official university CGPA→% formula before submitting)* |
-| **Education — MCA** | IGNOU, Delhi — **`[NEEDS CONFIRMATION: prompt header said "MCA 2025", rule 3 said "MCA (Ongoing final year)"]`** |
+| **Education — B.Tech** | **Mechanical Engineering** — JNTUH (2020) — **`6.81 CGPA` / `63.1%`** *(confirmed by user)* |
+| **Education — MCA** | IGNOU, Delhi — **`Ongoing (final year)`** *(confirmed by user — NOT completed yet; never claim completed MCA)* |
 | **Signature File (local)** | `C:\Users\irish\Downloads\signSI.jpeg` *(verify exact portal KB/pixel dimensions before upload)* |
 | **Certifications** | CompTIA Security+ *(In Progress — never claim certified)* • Ethical Hacking Training *(Completed Coursework)* |
 

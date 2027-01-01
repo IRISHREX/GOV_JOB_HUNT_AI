@@ -29,3 +29,15 @@
   3. Confirm **JNTUH B.Tech `6.81 CGPA` → percentage** conversion formula.
   4. Provide **passport photo path** / confirm `signSI.jpeg` dimensions if needed during upload.
 - **How Completed:** `Applied`: **0** | `Prepared`: **7 official tabs opened** (`NeGD`, `OICL`, `NIELIT Delhi`, `NFSU`, `IIMK`, `IIFT`, `NCS`) | `Upcoming`: **1** (`UPSC CSE 2027`) | `Skipped`: **3** (`BARC`, `BHEL`, `NIT Warangal`).
+
+### Task 2: User Confirmed Profile, Live Tab Audit & OICL IBPS Tab Opened
+- **Steps Taken:**
+  1. User confirmed: **MCA is ongoing (final year)**, **Category = General (UR)**, **JNTUH B.Tech = `6.81 CGPA` / `63.1%`**, signature ready (`C:\Users\irish\Downloads\signSI.jpeg`), ask for **passport photo** when needed.
+  2. Updated `agent.md` with confirmed details (still keeping raw Aadhaar/PAN redacted from GitHub).
+  3. Audited live `JobHuntProfile` Chrome tabs via CDP:
+     - `orientalinsurance.org.in/careers`: Confirmed live IBPS registration link **`https://ibpsreg.ibps.in/oiclaoapr26/`** for **DR-AO Exercise 2026**. Opened it in a new tab!
+     - `negd.gov.in/careers/`: Verified live postings (no AppSec/VAPT posting active; closest IT role is `AM/DM/Manager Technical Solutions – Data Engineer`, closing `06/01/2027`).
+  4. Re-evaluated eligibility with **MCA ongoing**: **Skipped** `NIELIT Delhi`, `NFSU`, `IIMK`, `IIFT`, `IICA` (15 yrs exp), and `BISAG-N` (max 26 yrs).
+  5. Updated `govt_jobs_applied.md` & `memory.md`, committed and pushed to `IRISHREX/GOV_JOB_HUNT_AI`.
+- **Questions Asked:** Requested **passport photo file** (plus left-thumb impression / handwritten declaration if prompted on IBPS upload step) when Sohel proceeds with OICL AO Generalist registration.
+- **How Completed:** **OICL AO Generalist** (`12 Jan 2027`, ₹1,000) is **100% eligible** and open at `https://ibpsreg.ibps.in/oiclaoapr26/`. Waiting on user for photo upload, CAPTCHA, registration OTP, and payment.
